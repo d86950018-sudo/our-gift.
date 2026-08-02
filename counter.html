@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Time 🍪</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="gift-box">
+
+<h2>Since our first message... 🤎</h2>
+
+<div class="timer">
+
+<div>
+<span id="days">0</span>
+<small>Days</small>
+</div>
+
+<div>
+<span id="hours">0</span>
+<small>Hours</small>
+</div>
+
+<div>
+<span id="minutes">0</span>
+<small>Minutes</small>
+</div>
+
+<div>
+<span id="seconds">0</span>
+<small>Seconds</small>
+</div>
+
+</div>
+
+<br>
+
+<button onclick="location.href='first-time.html'">
+Continue 🍪
+</button>
+
+</div>
+
+
+<script>
+
+const startDate = new Date("April 8, 2026 20:33:00");
+
+function updateTimer(){
+
+const now = new Date();
+const difference = now - startDate;
+
+document.getElementById("days").innerHTML =
+Math.floor(difference / (1000 * 60 * 60 * 24));
+
+document.getElementById("hours").innerHTML =
+Math.floor((difference / (1000 * 60 * 60)) % 24);
+
+document.getElementById("minutes").innerHTML =
+Math.floor((difference / (1000 * 60)) % 60);
+
+document.getElementById("seconds").innerHTML =
+Math.floor((difference / 1000) % 60);
+
+}
+
+setInterval(updateTimer,1000);
+updateTimer();
+
+</script>
+ 
+</body>
+</html>

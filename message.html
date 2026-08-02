@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>With all my love 🤎</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#8B6F55;
+    font-family:Georgia, serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+.container{
+    width:90%;
+    max-width:420px;
+    text-align:center;
+}
+
+
+h1{
+    color:#F7E6CF;
+    font-size:28px;
+    margin-bottom:25px;
+}
+
+
+.card{
+    background:#F7E6CF;
+    color:#8B6F55;
+    padding:30px 25px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    line-height:1.8;
+    font-size:18px;
+}
+
+
+#message{
+    white-space:pre-line;
+}
+
+
+
+#continueBtn{
+
+    margin-top:25px;
+    padding:12px 40px;
+    border:none;
+    border-radius:30px;
+    background:#F7E6CF;
+    color:#8B6F55;
+    font-size:18px;
+    font-family:Georgia,serif;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>
+With all my love 🤎
+</h1>
+
+
+
+<div class="card">
+
+
+<div id="message"></div>
+
+
+</div>
+
+
+
+<button id="continueBtn">
+Continue 🤎
+</button>
+
+
+
+</div>
+
+
+
+
+<script>
+
+
+const text = `كل سنه وانت طيب ومعايا يبسلتى...
+
+احنا اه عرفنا بعض من وقت مش كتير اوى بس عرفتنى ان الموضوع مش وقت اصلا...
+
+I Like you❤️....
+
+وانا بعملك الشى ده عرفت قد اى انت مميز اوى عندى...
+
+وقد اى انت طيوب اوى معايا👈🏻👉🏻...
+
+ابغى اچولك شىء...
+
+عقبال 100000000000 سنه(وانا معاك)❤️🌝
+
+واحلى كوكيز وايس كوفى يمعلم 🍪🧋
+
+يبختى بيك يبسلتى 🤎`;
+
+
+
+let i = 0;
+
+
+
+function typing(){
+
+if(i < text.length){
+
+document.getElementById("message").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typing,45);
+
+}
+
+}
+
+
+
+typing();
+
+
+
+document.getElementById("continueBtn").onclick=function(){
+
+window.location.href="video.html";
+
+};
+
+
+
+</script>
+
+
+</body>
+
+</html>

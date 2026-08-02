@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Songs 🤎</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    background:#8B6F55;
+    font-family:"Georgia", serif;
+}
+
+.music-title{
+    color:#F7E6CF;
+    text-align:center;
+    margin-top:30px;
+    font-size:30px;
+}
+
+.songs{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:30px;
+    margin-top:35px;
+}
+
+.song-card{
+    background:#5F3D28;
+    width:350px;
+    min-height:130px;
+    padding:30px 25px;
+    border-radius:25px;
+    position:relative;
+    text-align:center;
+    color:#F7E6CF;
+    box-sizing:border-box;
+}
+
+.song-card::before{
+    content:"🍪";
+    position:absolute;
+    left:15px;
+    top:-12px;
+    font-size:20px;
+}
+
+.song-card h3{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+audio{
+    width:100%;
+}
+
+.continue-btn{
+    display:block;
+    margin:40px auto;
+    width:150px;
+    padding:12px;
+    background:#D2AE85;
+    color:#5F3D28;
+    text-decoration:none;
+    border-radius:25px;
+    text-align:center;
+    font-size:18px;
+}
+
+
+@media(max-width:500px){
+
+.song-card{
+    width:90%;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<h2 class="music-title">
+𝑶𝒖𝒓 𝑺𝒐𝒏𝒈𝒔 🤎
+</h2>
+
+
+
+<div class="songs">
+
+
+<div class="song-card">
+
+<h3>
+𝑳𝒐 𝑯𝒂𝒌𝒐𝒏 𝒀𝒂 𝑯𝒂𝒃𝒊𝒃𝒚 𝑮𝒉𝒆𝒓 𝑳𝒆𝒊𝒌 🤎
+</h3>
+
+<audio controls>
+<source src="music/AUD-20260801-WA0002.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+
+
+<div class="song-card">
+
+<h3>
+𝑹𝒂𝒔𝒎𝒂𝒌 𝑭𝒚 𝑲𝒉𝒂𝒚𝒂𝒍𝒚 🤎
+</h3>
+
+<audio controls>
+<source src="music/AUD-20260801-WA0000.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+
+
+<div class="song-card">
+
+<h3>
+𝑶𝒎𝒓𝒚 𝑬𝒃𝒕𝒅𝒂 🤎
+</h3>
+
+<audio controls>
+<source src="music/AUD-20260801-WA0001.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+
+</div>
+
+
+
+<a href="memories.html" class="continue-btn">
+Continue 🤎
+</a>
+
+
+
+</body>
+
+</html>

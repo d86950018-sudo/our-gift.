@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday 🤎</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#8B6F55;
+    font-family:Georgia, serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:90%;
+    max-width:420px;
+    text-align:center;
+}
+
+h1{
+    color:#F7E6CF;
+    font-size:27px;
+    margin-bottom:35px;
+    white-space:nowrap;
+}
+
+
+.card{
+    position:relative;
+    background:#F7E6CF;
+    border-radius:25px;
+    padding:35px 15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+
+.cookie{
+    position:absolute;
+    left:-22px;
+    top:25px;
+    font-size:38px;
+}
+
+
+.counter{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+}
+
+
+.box{
+    color:#8B6F55;
+    width:30%;
+}
+
+
+.number{
+    height:55px;
+    overflow:hidden;
+    font-size:45px;
+    font-weight:bold;
+}
+
+
+.number span{
+    display:block;
+    animation:slideUp .5s ease;
+}
+
+
+.label{
+    margin-top:8px;
+    font-size:16px;
+}
+
+
+.age{
+    margin-top:25px;
+    color:#8B6F55;
+    font-size:20px;
+}
+
+
+#continueBtn{
+
+    margin-top:30px;
+    padding:12px 40px;
+    border:none;
+    border-radius:30px;
+    background:#F7E6CF;
+    color:#8B6F55;
+    font-size:18px;
+    font-family:Georgia,serif;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+
+@keyframes slideUp{
+
+from{
+    transform:translateY(100%);
+    opacity:0;
+}
+
+to{
+    transform:translateY(0);
+    opacity:1;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>
+Happy Birthday, Bᥫ᭡ѕℓαty 🤎
+</h1>
+
+
+
+<div class="card">
+
+
+<div class="cookie">
+🍪
+</div>
+
+
+
+<div class="counter">
+
+
+<div class="box">
+
+<div class="number">
+<span id="years">0</span>
+</div>
+
+<div class="label">
+Years
+</div>
+
+</div>
+
+
+
+<div class="box">
+
+<div class="number">
+<span id="months">0</span>
+</div>
+
+<div class="label">
+Months
+</div>
+
+</div>
+
+
+
+<div class="box">
+
+<div class="number">
+<span id="days">0</span>
+</div>
+
+<div class="label">
+Days
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<div class="age">
+Age: <span id="age">0</span> 🎂
+</div>
+
+
+</div>
+
+
+
+<button id="continueBtn">
+Continue 🤎
+</button>
+
+
+
+</div>
+
+
+
+
+<script>
+
+
+const birthDate = new Date("2004-08-03");
+
+
+function updateCounter(){
+
+
+const now = new Date();
+
+
+let years = now.getFullYear() - birthDate.getFullYear();
+
+let months = now.getMonth() - birthDate.getMonth();
+
+let days = now.getDate() - birthDate.getDate();
+
+
+
+if(days < 0){
+
+months--;
+
+days += new Date(
+now.getFullYear(),
+now.getMonth(),
+0
+).getDate();
+
+}
+
+
+
+if(months < 0){
+
+years--;
+
+months += 12;
+
+}
+
+
+
+changeNumber("years",years);
+
+changeNumber("months",months);
+
+changeNumber("days",days);
+
+changeNumber("age",years);
+
+
+}
+
+
+
+function changeNumber(id,value){
+
+
+const element=document.getElementById(id);
+
+
+if(element.innerHTML != value){
+
+element.innerHTML=value;
+
+element.style.animation="none";
+
+
+setTimeout(()=>{
+
+element.style.animation="slideUp .5s ease";
+
+},10);
+
+
+}
+
+
+}
+
+
+
+updateCounter();
+
+
+setInterval(updateCounter,86400000);
+
+
+
+document.getElementById("continueBtn").onclick=function(){
+
+window.location.href="scratch.html";
+
+};
+
+
+</script>
+
+
+</body>
+
+</html>
